@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bélgica (459 estudios abiertos de Aptología)
+# Estudios de vivienda: Bélgica (460 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-belgica-1aecc/
 
@@ -191,6 +191,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Alquiler en Anvers (Bélgica) vs Posadas (Argentina): Anvers (Bélgica) es 4,6 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-posadas-ar.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-posadas-ar> |
 | [Alquiler en Anvers (Bélgica) vs Puerto-colombia (Colombia): Anvers (Bélgica) es 1,9 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-puerto-colombia-co.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-puerto-colombia-co> |
 | [Alquiler en Anvers (Bélgica) vs Punta del Este (Uruguay): Punta del Este (Uruguay) es 3,4 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-punta-del-este-uy.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-punta-del-este-uy> |
+| [Alquiler en Anvers (Bélgica) vs Quilmes (Argentina): Anvers (Bélgica) es 3,0 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-quilmes-ar.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-quilmes-ar> |
 | [Alquiler en Anvers (Bélgica) vs Quito (Ecuador): Anvers (Bélgica) es 1,5 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-quito-ec.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-quito-ec> |
 | [Alquiler en Anvers (Bélgica) vs Reims (Francia): Anvers (Bélgica) es 2,0 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-reims-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-reims-fr> |
 | [Alquiler en Anvers (Bélgica) vs Rennes (Francia): Anvers (Bélgica) es 1,9 veces más caro en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-alquiler-anvers-be-vs-rennes-fr.html) | <https://www.aptologia.com/estudios/comparar-alquiler-anvers-be-vs-rennes-fr> |
