@@ -1,4 +1,4 @@
-# Estudios de vivienda: Bélgica (526 estudios abiertos de Aptología)
+# Estudios de vivienda: Bélgica (527 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-belgica-1aecc/
 
@@ -473,6 +473,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Ostende (Bélgica) vs Passo Fundo (Brasil): Ostende (Bélgica) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-passo-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-passo-fundo-br> |
 | [Venta en Ostende (Bélgica) vs Paulínia (Brasil): Ostende (Bélgica) es 2,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-paulinia-br.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-paulinia-br> |
 | [Venta en Ostende (Bélgica) vs Pergamino (Argentina): Ostende (Bélgica) es 4,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-pergamino-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-pergamino-ar> |
+| [Venta en Ostende (Bélgica) vs Pinamar (Argentina): Ostende (Bélgica) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-pinamar-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-pinamar-ar> |
 | [Venta en Ostende (Bélgica) vs Poitiers (Francia): Ostende (Bélgica) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-poitiers-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-poitiers-fr> |
 | [Venta en Ostende (Bélgica) vs Pombal (Portugal): Ostende (Bélgica) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-pombal-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-pombal-pt> |
 | [Venta en Ostende (Bélgica) vs Port Coquitlam (Canadá): Port Coquitlam (Canadá) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-belgica-1aecc/comparar-venta-ostende-be-vs-port-coquitlam-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-ostende-be-vs-port-coquitlam-ca> |
